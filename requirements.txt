@@ -1,0 +1,8 @@
+# Semantic Kernel SDK (kernel, connectors, plugins)
+semantic-kernel>=1.48.0,<2.0.0
+
+# Load .env configuration (samples/service_settings.py)
+python-dotenv>=1.0.0,<2.0.0
+
+# Jupyter kernel support for 00-getting-started.ipynb
+ipykernel>=6.29.0,<7.0.0
